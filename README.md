@@ -26,7 +26,7 @@ To save or print the card, use the browser's print function and choose "Save as 
 
 ### Contact
 
-Ben Tordjman (GitHub: bentordjman)
+Benjamin Tordjman
 
 ---
 
@@ -54,4 +54,4 @@ Pour enregistrer ou imprimer la carte, utilisez la fonction d'impression du navi
 
 ### Contact
 
-Ben Tordjman (GitHub : bentordjman)
+Benjamin Tordjman
